@@ -1,0 +1,673 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>VôFerrari | Comedouros sob medida e resistentes</title>
+  <meta name="description" content="Comedouros elevados em madeira com tigelas de inox, feitos sob medida para cães e gatos. Atendimento em Jundiaí/SP e região. Peça orçamento no WhatsApp." />
+
+  <!-- Open Graph (opcional) -->
+  <meta property="og:title" content="VôFerrari | Comedouros sob medida e resistentes" />
+  <meta property="og:description" content="Comedouros sob medida em madeira + inox para cães e gatos. Atendimento em Jundiaí/SP e região. Orçamento no WhatsApp." />
+  <meta property="og:image" content="og-image.jpg" />
+  <meta property="og:type" content="website" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Topbar (contatos rápidos) -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <div class="topbar__left">
+        <span class="pill">📍 Atendo: <strong id="serviceAreaText">Jundiaí, SP e região</strong></span>
+        <span class="pill">🚚 Entrega/Retirada: <strong id="deliveryText">Retirada em Jundiaí • entrega próxima • Correios sob consulta</strong></span>
+      </div>
+
+      <div class="topbar__right">
+        <a class="topbar__link js-wa" data-text="Olá! Quero um orçamento de comedouro para meu pet." href="#" id="waTopLink">💬 <span id="waTopText">WhatsApp</span></a>
+        <a class="topbar__link" href="#" id="phoneLink">📞 <span id="phoneText">(11) 4601-1560</span></a>
+        <a class="topbar__link js-ig" href="#" target="_blank" rel="noopener">📷 <span id="igText">@antonioferrari38</span></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a class="brand" href="#top" aria-label="Ir para o topo">
+        <div class="brand__logo" aria-hidden="true">🐾</div>
+        <div class="brand__text">
+          <strong id="brandName">VôFerrari</strong>
+          <span id="brandSub">Antônio Ferrari • Comedouros para Pets</span>
+        </div>
+      </a>
+
+      <div style="display:flex; align-items:center; gap:10px;">
+        <button class="themeBtn" id="themeToggle" type="button" aria-label="Alternar tema" aria-pressed="false">☀️</button>
+
+        <button class="menuBtn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+      <nav class="nav" id="nav">
+        <a href="#catalogo">Modelos</a>
+        <a href="#tamanhos">Medidas</a>
+        <a href="#galeria">Fotos</a>
+        <a href="#beneficios">Benefícios</a>
+        <a href="#faq">Dúvidas</a>
+        <a class="btn btn--small btn--primary" href="#contato">Pedir Orçamento</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <p class="kicker" id="sloganText">“Comedouros sob medida e resistentes”</p>
+
+        <h1>
+          Comedouros elevados em
+          <span class="highlight">madeira + inox</span>
+          para cães e gatos
+        </h1>
+
+        <p class="subtitle">
+          Produção artesanal, com <strong>tigelas de inox</strong> e acabamento caprichado.
+          Personalizo <strong>altura</strong> e <strong>tamanho do comedouro</strong> conforme o seu pet.
+          <br />
+          <strong>Me chame no WhatsApp</strong> e eu te ajudo a escolher o ideal.
+        </p>
+
+        <div class="hero__cta">
+          <a class="btn btn--primary js-wa" id="whatsBtn"
+             data-text="Olá! Quero um orçamento de comedouro para meu pet."
+             href="#"
+             target="_blank" rel="noopener">
+            💬 Orçamento no WhatsApp
+          </a>
+
+          <a class="btn btn--ghost js-ig" href="#" target="_blank" rel="noopener">📷 Ver no Instagram</a>
+        </div>
+
+        <div class="hero__badges">
+          <div class="badge">📍 Jundiaí e região</div>
+          <div class="badge">📏 Sob medida (altura e tamanho)</div>
+          <div class="badge">🌳 Madeira + tigelas de inox</div>
+        </div>
+      </div>
+
+      <div class="hero__media">
+        <div class="mediaCard">
+          <img src="hero.jpg" alt="Estande do VôFerrari em feira, com comedouros elevados para pets" />
+          <div class="mediaCard__caption">
+            <strong>Feiras e encomendas</strong>
+            <span id="fairsText">Vendas em feiras (Parque da Uva) quando estiverem ocorrendo</span>
+          </div>
+        </div>
+
+        <div class="miniGrid">
+          <div class="miniCard">
+            <strong>Materiais</strong>
+            <span>Estrutura em madeira + tigelas de inox</span>
+          </div>
+          <div class="miniCard">
+            <strong>Entrega</strong>
+            <span>Retirada em Jundiaí • entrega próxima • Correios sob consulta</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Diferenciais -->
+  <section class="section">
+    <div class="container">
+      <div class="section__head">
+        <h2>Por que escolher o VôFerrari?</h2>
+        <p>Peças resistentes, feitas sob medida e com foco no conforto do pet e praticidade no dia a dia.</p>
+      </div>
+
+      <div class="grid3">
+        <article class="feature">
+          <div class="feature__icon">🧼</div>
+          <h3>Tigela removível</h3>
+          <p>Tigelas de inox fáceis de retirar e higienizar. Mais praticidade para água e ração.</p>
+        </article>
+        <article class="feature">
+          <div class="feature__icon">📏</div>
+          <h3>Altura certa</h3>
+          <p>Comedouro elevado para ajudar o pet a comer com mais conforto. Ajusto a altura conforme o porte.</p>
+        </article>
+        <article class="feature">
+          <div class="feature__icon">💪</div>
+          <h3>Resistente</h3>
+          <p>Estrutura em madeira com bom acabamento e alta durabilidade — feita para durar.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATÁLOGO -->
+  <section class="section section--alt" id="catalogo">
+    <div class="container">
+      <div class="section__head">
+        <h2>Modelos (sob consulta)</h2>
+        <p>Uso estes exemplos para você ter uma ideia. Cada peça pode ser ajustada em <strong>altura</strong> e <strong>tamanho</strong>.</p>
+      </div>
+
+      <div class="catalogControls">
+        <div class="chips" id="catalogChips" role="tablist" aria-label="Filtros do catálogo">
+          <button class="chip isActive" data-filter="all" role="tab" aria-selected="true">Todos</button>
+          <button class="chip" data-filter="caes" role="tab">Cães</button>
+          <button class="chip" data-filter="gatos" role="tab">Gatos</button>
+          <button class="chip" data-filter="elevado" role="tab">Elevado</button>
+          <button class="chip" data-filter="duplo" role="tab">Duplo</button>
+          <button class="chip" data-filter="sobmedida" role="tab">Sob medida</button>
+        </div>
+
+        <div class="searchBox">
+          <input id="catalogSearch" type="search" placeholder="Buscar (ex.: inox, duplo, pequeno...)" aria-label="Buscar no catálogo" />
+        </div>
+      </div>
+
+      <div class="catalogGrid" id="catalogGrid">
+        <!-- Item 1 -->
+        <article class="catalogItem" data-tags="caes elevado inox madeira medio">
+          <div class="catalogItem__img">
+  <button class="catalogThumb" type="button"
+          data-front="produto-1.jpg"
+          data-top="produto-1-top.jpg"
+          data-side="produto-1-side.jpg"
+          aria-label="Ver mais fotos do modelo VF-001">
+    <img src="produto-1.jpg" alt="Comedouro elevado com tigela de inox" />
+  </button>
+</div>
+          <div class="catalogItem__body">
+            <div class="catalogItem__top">
+              <h3>Elevado 1 tigela (inox)</h3>
+              <span class="pill pill--small">Sob consulta</span>
+            </div>
+            <p>Modelo elevado com tigela removível de inox. Ideal para mais conforto na alimentação.</p>
+            <ul class="list">
+              <li>✔️ Altura sob medida</li>
+              <li>✔️ Tigela de inox removível</li>
+              <li>✔️ Estrutura em madeira</li>
+            </ul>
+            <div class="catalogItem__footer">
+              <span class="muted tiny">Código: <strong>VF-001</strong></span>
+              <button class="btn btn--small btn--primary js-order" data-code="VF-001" data-name="Elevado 1 tigela (inox)">Quero este</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Item 2 -->
+        <article class="catalogItem" data-tags="caes duplo elevado inox madeira grande">
+          <div class="catalogItem__img">
+  <button class="catalogThumb" type="button"
+          data-front="produto-2.jpg"
+          data-top="produto-2-top.jpg"
+          data-side="produto-2-side.jpg"
+          aria-label="Ver mais fotos do modelo VF-002">
+    <img src="produto-2.jpg" alt="Comedouro duplo elevado" />
+  </button>
+</div>
+          <div class="catalogItem__body">
+            <div class="catalogItem__top">
+              <h3>Duplo (água + ração)</h3>
+              <span class="pill pill--small">Sob consulta</span>
+            </div>
+            <p>Duas tigelas (água e ração) com altura ajustada ao porte do seu pet.</p>
+            <ul class="list">
+              <li>✔️ Duplo: água + ração</li>
+              <li>✔️ Fácil de limpar</li>
+              <li>✔️ Feito sob medida</li>
+            </ul>
+            <div class="catalogItem__footer">
+              <span class="muted tiny">Código: <strong>VF-002</strong></span>
+              <button class="btn btn--small btn--primary js-order" data-code="VF-002" data-name="Duplo (água + ração)">Quero este</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Item 3 -->
+        <article class="catalogItem" data-tags="gatos triplo inox madeira">
+          <div class="catalogItem__img">
+            <button class="catalogThumb" type="button"
+                    data-front="produto-3.jpg"
+                    data-top="produto-3.jpg"
+                    data-side="produto-3.jpg"
+                    aria-label="Ver mais fotos do modelo VF-003">
+              <img src="produto-3.jpg" alt="Comedouro triplo com 3 tigelas de inox" />
+            </button>
+          </div>
+          <div class="catalogItem__body">
+            <div class="catalogItem__top">
+              <h3>Triplo (3 tigelas)</h3>
+              <span class="pill pill--small">Sob consulta</span>
+            </div>
+            <p>Comedouro com <strong>3 tigelas de inox</strong> — ótimo para água + ração + um extra.</p>
+            <ul class="list">
+              <li>✔️ 3 tigelas removíveis</li>
+              <li>✔️ Medidas ajustáveis</li>
+              <li>✔️ Estrutura em madeira</li>
+            </ul>
+            <div class="catalogItem__footer">
+              <span class="muted tiny">Código: <strong>VF-003</strong></span>
+              <button class="btn btn--small btn--primary js-order" data-code="VF-003" data-name="Triplo (3 tigelas)">Quero este</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Item 4 -->
+        <article class="catalogItem" data-tags="sobmedida caes caminha madeira">
+          <div class="catalogItem__img">
+            <button class="catalogThumb" type="button"
+                    data-front="produto-4.jpg"
+                    data-top="produto-4.jpg"
+                    data-side="produto-4.jpg"
+                    aria-label="Ver mais fotos do modelo VF-004">
+              <img src="produto-4.jpg" alt="Cachorro em caminha de madeira na varanda" />
+            </button>
+          </div>
+          <div class="catalogItem__body">
+            <div class="catalogItem__top">
+              <h3>Caminha</h3>
+              <span class="pill pill--small">Sob consulta</span>
+            </div>
+            <p>Caminha em madeira feita no tamanho do seu pet — ideal para casa, apê e varanda.</p>
+            <ul class="list">
+              <li>✔️ Tamanho sob medida</li>
+              <li>✔️ Madeira resistente</li>
+              <li>✔️ Acabamento caprichado</li>
+            </ul>
+            <div class="catalogItem__footer">
+              <span class="muted tiny">Código: <strong>VF-004</strong></span>
+              <button class="btn btn--small btn--primary js-order" data-code="VF-004" data-name="Caminha">Quero este</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Item 5 -->
+        <article class="catalogItem" data-tags="caes elevado grande reforcado inox madeira">
+          <div class="catalogItem__img">
+  <button class="catalogThumb" type="button"
+          data-front="produto-5.jpg"
+          data-top="produto-5-top.jpg"
+          data-side="produto-5-side.jpg"
+          aria-label="Ver mais fotos do modelo VF-005">
+    <img src="produto-5.jpg" alt="Comedouro elevado reforçado para porte grande" />
+  </button>
+</div>
+          <div class="catalogItem__body">
+            <div class="catalogItem__top">
+              <h3>Elevado (porte grande)</h3>
+              <span class="pill pill--small">Sob consulta</span>
+            </div>
+            <p>Estrutura reforçada e altura ideal para pets de porte grande.</p>
+            <ul class="list">
+              <li>✔️ Reforçado</li>
+              <li>✔️ Altura personalizada</li>
+              <li>✔️ Tigelas de inox</li>
+            </ul>
+            <div class="catalogItem__footer">
+              <span class="muted tiny">Código: <strong>VF-005</strong></span>
+              <button class="btn btn--small btn--primary js-order" data-code="VF-005" data-name="Elevado (porte grande)">Quero este</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Item 6 -->
+        <article class="catalogItem" data-tags="casinha passarinhos madeira artesanal">
+          <div class="catalogItem__img">
+            <button class="catalogThumb" type="button"
+                    data-front="produto-6.jpg"
+                    data-top="produto-6.jpg"
+                    data-side="produto-6.jpg"
+                    aria-label="Ver mais fotos do modelo VF-006">
+              <img src="produto-6.jpg" alt="Casinha de madeira para passarinhos" />
+            </button>
+          </div>
+          <div class="catalogItem__body">
+            <div class="catalogItem__top">
+              <h3>Casinha para passarinhos</h3>
+              <span class="pill pill--small">Sob consulta</span>
+            </div>
+            <p>Casinha em madeira com acabamento artesanal — perfeita para jardim, varanda e área externa.</p>
+            <ul class="list">
+              <li>✔️ Madeira com acabamento caprichado</li>
+              <li>✔️ Pode pendurar (gancho)</li>
+              <li>✔️ Ideal para áreas externas</li>
+            </ul>
+            <div class="catalogItem__footer">
+              <span class="muted tiny">Código: <strong>VF-006</strong></span>
+              <button class="btn btn--small btn--primary js-order" data-code="VF-006" data-name="Casinha para passarinhos">Quero este</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="note">
+        <strong>Como pedir:</strong> clique em “Quero este” (leva o código no WhatsApp) ou desça até <a href="#contato">Contato</a>.
+      </div>
+    </div>
+  </section>
+
+  <!-- TAMANHOS -->
+  <section class="section" id="tamanhos">
+    <div class="container">
+      <div class="section__head">
+        <h2>Medidas e como escolher</h2>
+        <p>Como é sob medida, eu te ajudo a definir altura e tamanho ideais com base no porte do seu pet.</p>
+      </div>
+
+      <div class="sizesLayout">
+        <div class="card">
+          <h3>O que eu preciso saber</h3>
+          <p class="muted">Para acertar a altura e o tamanho do comedouro, me envie:</p>
+
+          <ol class="steps">
+            <li><strong>Raça/porte</strong> (pequeno, médio, grande) e idade aproximada.</li>
+            <li><strong>Altura aproximada</strong> do pet (até o peito/ombro, se possível).</li>
+            <li>Se prefere <strong>simples ou duplo</strong> (água + ração).</li>
+            <li>Sua <strong>cidade/bairro</strong> (para combinar retirada/entrega).</li>
+          </ol>
+
+          <div class="ctaBox">
+            <p><strong>Quer que eu indique o ideal?</strong> Me mande as informações acima no WhatsApp.</p>
+            <a class="btn btn--primary js-wa"
+               data-text="Olá! Pode me ajudar a escolher a altura/tamanho do comedouro? Meu pet é [PORTE/RAÇA] e tem aprox. [ALTURA] cm. Quero [SIMPLES/DUPLO]. Moro em [CIDADE]."
+               href="#" target="_blank" rel="noopener">💬 Quero ajuda no tamanho</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Exemplo de benefícios do comedouro elevado</h3>
+          <p class="muted">A altura adequada pode ajudar o pet a comer mais confortável e com melhor postura.</p>
+          <div class="howImg">
+            <img src="medidas.jpg" alt="Cartaz com informações sobre benefícios do comedouro elevado" />
+          </div>
+          <div class="note" style="margin-top:12px;">
+            A limpeza deve ser feita diariamente com detergente neutro. Em caso de dúvidas sobre alimentação ou saúde do pet,
+            consulte um médico veterinário.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galeria -->
+  <section class="section section--alt" id="galeria">
+    <div class="container">
+      <div class="section__head">
+        <h2>Galeria de fotos</h2>
+        <p>Algumas fotos do trabalho e das feiras. Quer ver mais? <a class="js-ig" href="#" target="_blank" rel="noopener">Acesse o Instagram</a>.</p>
+      </div>
+
+      <div class="gallery" id="gallery">
+        <button class="gallery__item" data-full="galeria-1.jpg" aria-label="Abrir foto 1"><img src="galeria-1.jpg" alt="Estande com comedouros para pets" /></button>
+        <button class="gallery__item" data-full="galeria-2.jpg" aria-label="Abrir foto 2"><img src="galeria-2.jpg" alt="Produção de comedouros em madeira" /></button>
+        <button class="gallery__item" data-full="galeria-3.jpg" aria-label="Abrir foto 3"><img src="galeria-3.jpg" alt="Antônio Ferrari (VôFerrari)" /></button>
+        <button class="gallery__item" data-full="galeria-4.jpg" aria-label="Abrir foto 4"><img src="galeria-4.jpg" alt="Cartaz de benefícios do comedouro elevado" /></button>
+        <button class="gallery__item" data-full="galeria-5.jpg" aria-label="Abrir foto 5"><img src="galeria-5.jpg" alt="Detalhes do processo de montagem" /></button>
+        <button class="gallery__item" data-full="galeria-6.jpg" aria-label="Abrir foto 6"><img src="galeria-6.jpg" alt="Comedouros em exposição" /></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefícios -->
+  <section class="section" id="beneficios">
+    <div class="container">
+      <div class="section__head">
+        <h2>Benefícios do comedouro elevado</h2>
+        <p>O comedouro elevado pode trazer mais conforto e ajudar na postura do pet durante a alimentação.</p>
+      </div>
+
+      <div class="card">
+        <ul class="steps" style="margin:0;">
+          <li>Proporciona mais conforto</li>
+          <li>Pode favorecer a sensação de saciedade, auxiliando no controle de peso</li>
+          <li>Pode ajudar na digestão de água e alimentos</li>
+          <li>Pode ajudar a reduzir desconfortos cervicais e musculares</li>
+          <li>Pode reduzir o risco de engasgos, vômitos e refluxo em alguns casos</li>
+          <li>Mantém a alimentação mais higiênica ao evitar contato com insetos</li>
+        </ul>
+
+        <div class="note" style="margin-top:12px;">
+          Observação: benefícios variam de animal para animal. Em caso de dúvidas sobre a alimentação ou saúde do seu pet,
+          consulte um médico veterinário.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section__head">
+        <h2>Dúvidas frequentes</h2>
+        <p>Se ficar alguma dúvida, é só chamar no WhatsApp.</p>
+      </div>
+
+      <div class="faq">
+        <details>
+          <summary>Quais tamanhos você faz?</summary>
+          <div class="faq__content">Faço sob medida. Personalizo a <strong>altura</strong> e o <strong>tamanho do comedouro</strong> conforme o porte do pet.</div>
+        </details>
+        <details>
+          <summary>Quais materiais você usa?</summary>
+          <div class="faq__content">Estrutura em <strong>madeira</strong> e <strong>tigelas de inox</strong> (removíveis).</div>
+        </details>
+        <details>
+          <summary>Entrega para quais regiões?</summary>
+          <div class="faq__content">Atendo <strong>Jundiaí/SP e região</strong>. Combino <strong>retirada</strong> ou <strong>entrega em local próximo</strong>. Envio pelos <strong>Correios sob consulta</strong>.</div>
+        </details>
+        <details>
+          <summary>Onde posso comprar?</summary>
+          <div class="faq__content">Sem endereço fixo. Vendo por encomenda e, ocasionalmente, em feiras no <strong>Parque da Uva</strong> (quando estiverem ocorrendo).</div>
+        </details>
+        <details>
+          <summary>Como faço para pedir um orçamento?</summary>
+          <div class="faq__content">Chame no WhatsApp e diga: porte/raça, se quer simples ou duplo, altura aproximada do pet e sua cidade/bairro.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section class="section section--alt" id="contato">
+    <div class="container">
+      <div class="section__head">
+        <h2>Fale comigo</h2>
+        <p>O botão “Quero este” do catálogo já envia o código do modelo no WhatsApp.</p>
+      </div>
+
+      <div class="contact">
+        <div class="contact__info">
+          <div class="card">
+            <h3>Contato direto</h3>
+            <p class="muted">Atendimento por WhatsApp/telefone e pelo Instagram.</p>
+
+            <div class="contactLine">
+              <span class="contactIcon">💬</span>
+              <div>
+                <strong>WhatsApp</strong>
+                <div><a class="js-wa" data-text="Olá! Quero um orçamento de comedouro para meu pet." href="#" target="_blank" rel="noopener" id="waContactLink"><span id="waContactText">+55 (11) 99974-8641</span></a></div>
+              </div>
+            </div>
+
+            <div class="contactLine">
+              <span class="contactIcon">📞</span>
+              <div>
+                <strong>Telefone</strong>
+                <div><a href="#" id="phoneContactLink"><span id="phoneContactText">(11) 4601-1560</span></a></div>
+              </div>
+            </div>
+
+            <div class="contactLine">
+              <span class="contactIcon">📷</span>
+              <div>
+                <strong>Instagram</strong>
+                <div><a class="js-ig" href="#" target="_blank" rel="noopener"><span id="igContactText">@antonioferrari38</span></a></div>
+              </div>
+            </div>
+
+            <div class="contactLine">
+              <span class="contactIcon">📍</span>
+              <div>
+                <strong>Região</strong>
+                <div>Jundiaí/SP e região • Feiras no Parque da Uva (ocasionalmente)</div>
+              </div>
+            </div>
+
+            <div class="ctaBox">
+              <p><strong>Quer mais rápido?</strong> Clique abaixo e me mande uma mensagem.</p>
+              <a class="btn btn--primary js-wa"
+                 data-text="Olá! Quero um orçamento de comedouro para meu pet."
+                 href="#" target="_blank" rel="noopener">💬 Orçamento no WhatsApp</a>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact__form card" id="leadForm" novalidate>
+          <h3>Formulário de orçamento</h3>
+
+          <div class="fieldRow">
+            <label class="field">
+              <span>Seu nome</span>
+              <input type="text" name="name" placeholder="Ex.: Maria" required />
+              <small class="error"></small>
+            </label>
+
+            <label class="field">
+              <span>WhatsApp</span>
+              <input type="tel" name="whatsapp" placeholder="Ex.: (11) 91234-5678" required />
+              <small class="error"></small>
+            </label>
+          </div>
+
+          <div class="fieldRow">
+            <label class="field">
+              <span>Tamanho desejado</span>
+              <select name="size" required>
+                <option value="">Selecione...</option>
+                <option>P</option>
+                <option>M</option>
+                <option>G</option>
+                <option>Sob medida</option>
+              </select>
+              <small class="error"></small>
+            </label>
+
+            <label class="field">
+              <span>Tipo de comedouro</span>
+              <select name="type" required>
+                <option value="">Selecione...</option>
+                <option>Simples</option>
+                <option>Duplo</option>
+                <option>Elevado</option>
+                <option>Sob medida</option>
+              </select>
+              <small class="error"></small>
+            </label>
+          </div>
+
+          <label class="field">
+            <span>Modelo do catálogo (opcional)</span>
+            <input type="text" name="catalogCode" placeholder="Ex.: VF-002 (ou deixe em branco)" />
+            <small class="error"></small>
+          </label>
+
+          <label class="field">
+            <span>Mensagem</span>
+            <textarea name="message" rows="5" placeholder="Conte o porte do pet, se quer simples/duplo, altura aproximada, cidade/bairro..." required></textarea>
+            <small class="error"></small>
+          </label>
+
+          <button class="btn btn--primary" type="submit">Enviar pedido</button>
+          <p class="muted tiny" id="formStatus" role="status" aria-live="polite"></p>
+
+          <p class="muted tiny">
+            *Este formulário abre o WhatsApp com uma mensagem pronta.
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__left">
+        <div class="brand brand--footer">
+          <div class="brand__logo" aria-hidden="true">🐾</div>
+          <div class="brand__text">
+            <strong>VôFerrari</strong>
+            <span>Antônio Ferrari • Jundiaí/SP</span>
+          </div>
+        </div>
+        <p class="muted">
+          © <span id="year"></span> — VôFerrari. Todos os direitos reservados.
+        </p>
+      </div>
+
+      <div class="footer__right">
+        <a href="#top">Voltar ao topo ↑</a>
+        <a href="#catalogo">Modelos</a>
+        <a href="#tamanhos">Medidas</a>
+        <a href="#contato">Contato</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox da galeria -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Fechar">✕</button>
+    <img id="lightboxImg" alt="Imagem ampliada" />
+  </div>
+
+  
+<!-- Lightbox do catálogo (3 fotos: frente + topo + lateral) -->
+<div class="prodLightbox" id="prodLightbox" aria-hidden="true">
+  <div class="prodLightbox__panel" role="dialog" aria-modal="true" aria-label="Fotos do produto">
+    <div class="prodLightbox__head">
+      <strong id="prodLbTitle"></strong>
+      <button class="prodLightbox__close" id="prodLightboxClose" aria-label="Fechar">✕</button>
+    </div>
+
+    <div class="prodLightbox__content">
+      <div class="prodLightbox__main">
+        <img id="prodLbMain" alt="Frente" />
+        <p class="prodLightbox__hint">Clique nas miniaturas para ampliar.</p>
+      </div>
+
+      <div class="prodLightbox__thumbs" aria-label="Outras fotos">
+        <button class="prodThumb" id="prodTopBtn" type="button" aria-label="Ver foto de cima (topo)">
+          <span>Topo</span>
+          <img id="prodLbTop" alt="Topo" />
+          <em class="prodMissing">Imagem topo não enviada</em>
+        </button>
+
+        <button class="prodThumb" id="prodSideBtn" type="button" aria-label="Ver foto de lado (lateral)">
+          <span>Lateral</span>
+          <img id="prodLbSide" alt="Lateral" />
+          <em class="prodMissing">Imagem lateral não enviada</em>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+  <!-- Botão flutuante do WhatsApp -->
+  <a class="floatWA js-wa" data-text="Olá! Quero um orçamento de comedouro para meu pet."
+     href="#"
+     target="_blank" rel="noopener" aria-label="Chamar no WhatsApp">
+    💬
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
